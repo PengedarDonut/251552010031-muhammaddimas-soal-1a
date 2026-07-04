@@ -1,0 +1,20 @@
+version: "3.9"
+
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        NAMA: "Muhammad Dimas"
+        NIM: "251552010031"
+        PRODI: "Teknik Informatika"
+        KAMPUS: "STMIK Tazkia"
+        MINAT: "Cloud Computing dan DevOps"
+        ALASAN: "Teknologi adalah kunci perubahan dunia. Saya ingin menjadi bagian dari inovasi yang memberikan dampak nyata bagi masyarakat."
+        CITA: "Menjadi profesional teknologi yang handal dan terus berkembang mengikuti kebutuhan industri digital masa depan."
+    image: profil-muhammaddimas:latest
+    container_name: profil-muhammaddimas
+    ports:
+      - "8505:80"   # ganti angka kiri sesuai port yang dibagi ke kamu
+    restart: unless-stopped
